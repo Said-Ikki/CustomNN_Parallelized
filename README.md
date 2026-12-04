@@ -2,4 +2,4 @@
 
 Parallelizing a Neural Network using Message Passing Interface (MPI) Processes in C & C++
 
-[Link Text](Online-Safe_Parallel_Report.pdf)
+[Report of our Methodology and Results](Online-Safe_Parallel_Report.pdf)
