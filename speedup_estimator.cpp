@@ -32,6 +32,9 @@ int main(int argc, char **argv) {
                     + ((float)layer_count)*(a * log(p_arr[p]) + (float)(8 * nodes_and_weights * nodes_and_weights * 2)*(p-1))/(float)(B*p_arr[p]) ) * epochs;
         
         printf("Proc Count: %.0f  BackProp Estimate: %f \n", p_arr[p], time);
+    for(int p = 0; p < sizeof(p_arr)/sizeof(p_arr[0]); p++) {
+        float time = (x*((layer_count * nodes_and_weights * nodes_and_weights)/p_arr[p]) + (8)*(a * log(p_arr[p]) + (8 * layer_count)*(p-1))/B*p_arr[p] ) * epochs;
+        printf("Proc Count: %.0f  Estimate: %f \n", p_arr[p], time);
     }
     
 
